@@ -1,60 +1,61 @@
-Aadhaar-Verifier
 
-A lightweight, dependency-free npm package to validate Indian Aadhaar numbers using the Verhoeff checksum algorithm.
+# Aadhaar-Verifier
 
-This package checks:
+A lightweight, dependency-free npm package to validate Indian Aadhaar numbers using the Verhoeff checksum algorithm. It checks for a correct 12-digit numeric format and a valid checksum as per UIDAI specifications, without verifying ownership or querying UIDAI databases.
 
-Correct 12-digit numeric format
+If you want a short npm-style description or a GitHub repo tagline, I can tweak this to fit perfectly.
+## API Reference
 
-Valid checksum as per UIDAI specification
+#### Get all items
 
-❗ This package does NOT verify Aadhaar ownership or check UIDAI databases. It only validates the number mathematically.
-
-📦 Installation
-npm install aadhaar-validator
-
-
-or with yarn:
-
-yarn add aadhaar-validator
-
-🚀 Usage
-ES Module (Recommended)
+```http
 import { isValidAadhaar } from "aadhaar-validator";
 
-console.log(isValidAadhaar("123412341234")); // true or false
-console.log(isValidAadhaar("111122223333")); // false
+isValidAadhaar("123412341234"); // true
+isValidAadhaar("111122223333"); // false
 
-CommonJS (if supported in your setup)
-const { isValidAadhaar } = require("aadhaar-validator");
+```
 
-console.log(isValidAadhaar("123412341234"));
 
-✅ API Reference
-isValidAadhaar(aadhaar: string): boolean
+## Run Locally
 
-Validates an Aadhaar number.
+Clone the project
 
-Parameters
-Name	Type	Description
-aadhaar	string	12-digit Aadhaar number
-Returns
+```bash
+  git clone https://github.com/neerajpandit/aadhaar-verifier.git
+```
 
-true → Valid Aadhaar number
+Go to the project directory
 
-false → Invalid Aadhaar number
+```bash
+  cd aadhaar-verifier
+```
 
-🧠 How It Works
+Install dependencies
 
-The Aadhaar number uses the Verhoeff algorithm, a checksum formula designed to detect:
+```bash
+  npm install
+```
 
-Single-digit errors
+Start the server
 
-Transposition errors
+```bash
+  npm run start
+```
 
-This package implements the official Verhoeff tables to ensure accurate validation.
 
-✨ Features
+## License
+
+[MIT](https://choosealicense.com/licenses/mit/)
+
+
+## Authors
+
+- [@neerajpandit](https://www.github.com/neerajpandit)
+
+
+
+## ✨ Features
 
 ✔️ Verhoeff checksum validation
 
@@ -65,8 +66,7 @@ This package implements the official Verhoeff tables to ensure accurate validati
 ✔️ Works in Node.js & modern browsers
 
 ✔️ ES Module support
-
-⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 This package only validates the Aadhaar number format and checksum.
 
@@ -79,8 +79,7 @@ It:
 ❌ Should NOT be used as legal proof
 
 Use this package only for input validation purposes.
-
-🛡️ Security & Privacy
+## 🛡️ Security & Privacy
 
 No network calls
 
@@ -91,8 +90,7 @@ No logging
 No Aadhaar data is transmitted or saved
 
 Safe to use in frontend and backend applications.
-
-🧪 Example Use Cases
+## 🧪 Example Use Cases
 
 Form validation
 
@@ -101,49 +99,3 @@ User input verification
 Pre-submission checks
 
 Preventing invalid Aadhaar entries
-
-📁 Package Size
-
-Minimal footprint
-
-Zero dependencies
-
-🧩 Compatibility
-
-Node.js 14+
-
-Modern browsers
-
-Works with frameworks like:
-
-Express
-
-NestJS
-
-Next.js
-
-React
-
-Angular
-
-🛠️ Contributing
-
-Contributions are welcome!
-
-Fork the repository
-
-Create a feature branch
-
-Commit your changes
-
-Open a Pull Request
-
-📄 License
-
-MIT License
-
-👨‍💻 Author
-
-Neeraj Pandey
-
-If you find this package helpful, please ⭐ it on GitHub and share it with others.
