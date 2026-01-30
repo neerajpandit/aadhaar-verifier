@@ -1,0 +1,17 @@
+{
+  "name": "aadhaar-verifier",
+  "version": "1.0.0",
+  "description": "A simple npm package to validate Indian Aadhaar numbers using Verhoeff algorithm",
+  "type": "module",
+  "main": "src/index.js",
+  "keywords": [
+    "aadhaar",
+    "aadhaar-validator",
+    "aadhaar-verifier",
+    "uidai",
+    "india",
+    "verhoeff"
+  ],
+  "author": "Neeraj Pandey",
+  "license": "MIT"
+}
